@@ -1,5 +1,8 @@
 ---
-okf_version: "0.2"
+okf_version: "0.3"
+title: Dartmouth skills
+description: Agent Skills for Dartmouth services (Dartmouth Chat, the Computing Dashboard, langchain_dartmouth, decision models, branding, presentations). Use it when an agent helps someone with Dartmouth AI and research computing resources.
+license: BSD-3-Clause
 ---
 
 # Skills

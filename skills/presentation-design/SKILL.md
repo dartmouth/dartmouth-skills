@@ -5,7 +5,7 @@ type: Agent Skill
 title: presentation-design — slides that support a speaker
 tags: [presentation-design, slides, public-speaking, assertion-evidence, multimedia-learning, technical-presentations]
 generated: { by: kilo/zai-org.glm-5.3-flash, at: 2026-11-11T10:50:00-05:00 }
-status: stable
+status: draft
 sources:
   - id: mayer-multimedia
     resource: https://www.jsu.edu/online/faculty/MULTIMEDIA%20LEARNING%20by%20Richard%20E.%20Mayer.pdf

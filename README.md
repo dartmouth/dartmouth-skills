@@ -2,7 +2,7 @@
 
 # Dartmouth skills
 
-Agent Skills ([agentskills.io](https://agentskills.io/specification)) for Dartmouth services. Every markdown file carries [Open Knowledge Format v0.2](https://github.com/GoogleCloudPlatform/open-knowledge-format/blob/main/SPEC.md) frontmatter, so each file records where it came from and when it should be refreshed.
+Agent Skills ([agentskills.io](https://agentskills.io/specification)) for Dartmouth services. Every markdown file carries [Open Knowledge Format v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) frontmatter, so each file records where it came from, whether a person has reviewed its current text, and when it should be refreshed.
 
 > [!IMPORTANT]
 > **Internal skills live in a separate repo.** Skills that deal with Dartmouth's internal APIs or internal data are **not** in this public repo. They can be found in the Dartmouth-only sibling repo: **https://github.com/dartmouth/dartmouth-internal-skills**
@@ -42,7 +42,7 @@ Without the CLI, copy `skills/<name>/` into `.agents/skills/`, and symlink it in
 ```
 .claude-plugin/        marketplace.json + plugin.json (Claude plugin distribution)
 skills/
-  index.md             OKF catalog (okf_version: "0.2")
+  index.md             OKF bundle root + catalog (okf_version: "0.3")
   log.md               OKF change log
   <skill>/
     SKILL.md           frontmatter: Agent Skills (name, description) + OKF fields

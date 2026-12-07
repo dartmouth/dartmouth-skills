@@ -5,6 +5,7 @@ type: Agent Skill
 title: langchain_dartmouth — library usage guide
 tags: [langchain-dartmouth, langchain, python, llm, rag, embeddings, decision-models]
 generated: { by: kilo/zai-org.glm-5.3-flash, at: 2026-11-05T13:00:00-05:00 }
+stale_after: 2027-02-05T00:00:00Z
 status: draft
 sources:
   - id: lcd-repo
